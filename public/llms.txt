@@ -17,11 +17,11 @@ Krishora Technologies specializes in building production-grade AI systems, custo
 Our mission is to operationalize AI for businesses, ensuring scalability, security, and real-world value.
 
 ## Contact
-- Website: https://krishoratech.com
+- Website: https://www.krishoratech.com
 - GitHub: https://github.com/Krishora-Technologies
 - Location: India (Serving Worldwide)
 
 ## Sections
-- [About](https://krishoratech.com/#about)
-- [Services](https://krishoratech.com/#services)
-- [Contact](https://krishoratech.com/#contact)
+- [About](https://www.krishoratech.com/#about)
+- [Services](https://www.krishoratech.com/#services)
+- [Contact](https://www.krishoratech.com/#contact)

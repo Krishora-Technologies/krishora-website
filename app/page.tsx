@@ -1,5 +1,6 @@
-import HomeClient from "@/components/HomeClient";
 import type { Metadata } from "next";
+import HomeClient from "@/components/HomeClient";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title:
@@ -18,13 +19,13 @@ export const metadata: Metadata = {
     "Generative AI development",
   ],
   alternates: {
-    canonical: "https://krishoratech.com",
+    canonical: SITE_URL,
   },
   openGraph: {
     title: "Krishora Technologies | AI Automation Experts",
     description:
       "Building the future of intelligent business systems. Custom LLM and AI automation services.",
-    url: "https://krishoratech.com",
+    url: SITE_URL,
     siteName: "Krishora Technologies",
     images: [{ url: "/og-image.jpg" }],
     type: "website",

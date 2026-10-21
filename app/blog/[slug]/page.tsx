@@ -1,8 +1,11 @@
+import type { Metadata } from "next";
+import Script from "next/script";
 import { getPostBySlug, getAllPosts } from "@/lib/blog";
 import { notFound } from "next/navigation";
 import ReactMarkdown from "react-markdown";
 import remarkGfm from "remark-gfm";
 import "../../../styles/pages/landing.css";
+import { getCanonicalUrl, SITE_URL } from "@/lib/site";
 
 // Generate static params for all known posts at build time
 export function generateStaticParams() {
@@ -16,13 +19,38 @@ export async function generateMetadata({
   params,
 }: {
   params: Promise<{ slug: string }>;
-}) {
+}): Promise<Metadata> {
   const resolvedParams = await params;
   try {
     const post = getPostBySlug(resolvedParams.slug);
+    const postUrl = getCanonicalUrl(`/blog/${resolvedParams.slug}`);
     return {
       title: `${post.title} | Krishora Technologies`,
       description: post.excerpt,
+      alternates: {
+        canonical: postUrl,
+      },
+      openGraph: {
+        title: `${post.title} | Krishora Technologies`,
+        description: post.excerpt,
+        url: postUrl,
+        type: "article",
+        publishedTime: post.date,
+        authors: [post.author || "Krishora Technologies"],
+        images: [
+          {
+            url: "/og-image.jpg",
+            width: 1200,
+            height: 630,
+            alt: post.title,
+          },
+        ],
+      },
+      twitter: {
+        card: "summary_large_image",
+        title: `${post.title} | Krishora Technologies`,
+        description: post.excerpt,
+      },
     };
   } catch (e) {
     return {
@@ -44,6 +72,34 @@ export default async function BlogPostPage({
     notFound();
   }
 
+  const postUrl = getCanonicalUrl(`/blog/${resolvedParams.slug}`);
+  const articleSchema = {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    headline: post.title,
+    description: post.excerpt,
+    datePublished: post.date,
+    dateModified: post.date,
+    mainEntityOfPage: {
+      "@type": "WebPage",
+      "@id": postUrl,
+    },
+    author: {
+      "@type": "Organization",
+      name: post.author || "Krishora Technologies",
+      url: SITE_URL,
+    },
+    publisher: {
+      "@type": "Organization",
+      name: "Krishora Technologies",
+      url: SITE_URL,
+      logo: {
+        "@type": "ImageObject",
+        url: `${SITE_URL}/logo.png`,
+      },
+    },
+  };
+
   return (
     <main
       style={{
@@ -54,6 +110,11 @@ export default async function BlogPostPage({
         color: "var(--text-primary)",
       }}
     >
+      <Script
+        id={`article-schema-${resolvedParams.slug}`}
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }}
+      />
       <article
         style={{ maxWidth: "800px", margin: "0 auto", padding: "0 24px" }}
       >

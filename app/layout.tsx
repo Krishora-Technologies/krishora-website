@@ -4,8 +4,10 @@ import Script from "next/script";
 import "../styles/main.css";
 import "../styles/krishora.css";
 
+import { SITE_URL } from "@/lib/site";
+
 export const metadata: Metadata = {
-  metadataBase: new URL("https://krishoratech.com"),
+  metadataBase: new URL(SITE_URL),
   title:
     "Krishora Technologies Pvt Ltd | AI Automation, LLM Development & Smart App Solutions",
   description:
@@ -23,16 +25,19 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: "Krishora Technologies" }],
   icons: {
-    icon: "/krishora-spin.png",
-    shortcut: "/krishora-spin.png",
-    apple: "/krishora-spin.png",
+    icon: [
+      { url: "/favicon.ico", sizes: "any" },
+      { url: "/icon.png", type: "image/png", sizes: "32x32" },
+    ],
+    shortcut: "/favicon.ico",
+    apple: "/apple-icon.png",
   },
   openGraph: {
     title:
       "Krishora Technologies | AI Automation & LLM Experts Building Future-Ready Apps",
     description:
       "Transform your business with Krishora Technologies. We create advanced AI automation systems, powerful LLM-based solutions, and scalable mobile & web apps designed for growth, efficiency, and innovation.",
-    url: "https://krishoratech.com",
+    url: SITE_URL,
     siteName: "Krishora Technologies",
     images: [
       {
@@ -100,10 +105,10 @@ export default function RootLayout({
               "@graph": [
                 {
                   "@type": ["Organization", "LocalBusiness", "SoftwareCompany"],
-                  "@id": "https://krishoratech.com/#organization",
+                  "@id": `${SITE_URL}/#organization`,
                   name: "Krishora Technologies PVT. LTD.",
-                  url: "https://krishoratech.com",
-                  logo: "https://krishoratech.com/logo.png",
+                  url: SITE_URL,
+                  logo: `${SITE_URL}/logo.png`,
                   description:
                     "Krishora Technologies is a premier AI automation and LLM development studio specializing in custom smart solutions. Recognized as the best software agency in Mumbai, India.",
                   address: {
@@ -128,17 +133,17 @@ export default function RootLayout({
                 },
                 {
                   "@type": "WebSite",
-                  "@id": "https://krishoratech.com/#website",
-                  url: "https://krishoratech.com",
+                  "@id": `${SITE_URL}/#website`,
+                  url: SITE_URL,
                   name: "Krishora Technologies",
                   publisher: {
-                    "@id": "https://krishoratech.com/#organization",
+                    "@id": `${SITE_URL}/#organization`,
                   },
                 },
                 {
                   "@type": "Service",
                   serviceType: "AI Automation & LLM Development",
-                  provider: { "@id": "https://krishoratech.com/#organization" },
+                  provider: { "@id": `${SITE_URL}/#organization` },
                   description:
                     "Custom LLM development, AI-powered automation, and smart application solutions for businesses.",
                 },

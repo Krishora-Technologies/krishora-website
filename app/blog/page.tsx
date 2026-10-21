@@ -1,11 +1,22 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { getAllPosts } from "@/lib/blog";
 import "../../styles/pages/landing.css"; // Ensure global styles are loaded
+import { getCanonicalUrl } from "@/lib/site";
 
-export const metadata = {
+export const metadata: Metadata = {
   title: "Blog & Insights | Krishora Technologies",
   description:
     "Read the latest insights on AI, LLM development, and software engineering from the best software agency.",
+  alternates: {
+    canonical: getCanonicalUrl("/blog"),
+  },
+  openGraph: {
+    title: "Blog & Insights | Krishora Technologies",
+    description:
+      "Read the latest insights on AI, LLM development, and software engineering from the best software agency.",
+    url: getCanonicalUrl("/blog"),
+  },
 };
 
 export default function BlogIndexPage() {

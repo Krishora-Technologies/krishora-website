@@ -1,5 +1,5 @@
 /* TEAM */
-    Site: https://krishoratech.com
+    Site: https://www.krishoratech.com
     GitHub: https://github.com/Krishora-Technologies
 
 /* SITE */
