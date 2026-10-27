@@ -1,27 +1,51 @@
-# Krishora Technologies
+# Krishora Technologies Pvt. Ltd.
 
-> Premier AI Automation & LLM Development Studio.
+> Premier AI Automation, Custom LLM Development & Intelligent Systems Engineering Studio.
 
 ## Overview
-Krishora Technologies specializes in building production-grade AI systems, custom LLMs, and intelligent automation for enterprises. We bridge the gap between AI potential and production reality.
+Krishora Technologies Pvt. Ltd. is an Indian artificial intelligence engineering company headquartered in Mumbai (Maharashtra). We design, fine-tune, and deploy production-grade Large Language Model (LLM) applications, enterprise Retrieval-Augmented Generation (RAG) pipelines, autonomous AI agent swarms, and end-to-end business workflow automation systems for global enterprises and fast-growing startups.
 
-## Core Services
-- **AI Chatbots**: Intelligent assistants for support, sales, and internal workflows.
-- **AI Voice Agents**: Human-like voice agents for inbound and outbound calls.
-- **LLM Application Development**: Custom GPT-style apps and copilots.
-- **RAG Systems**: Retrieval-Augmented Generation for context-aware AI.
-- **AI Agents**: Autonomous systems for task execution.
-- **AI Automation**: End-to-end intelligent pipelines.
+## Entity Grounding
+- Legal Name: Krishora Technologies Private Limited
+- Common Name: Krishora Technologies
+- HQ Location: Mumbai, Maharashtra, India (Operating across Bandra Kurla Complex, Andheri, and Thane)
+- Phone: +91-8108181629
+- Email: contact@krishoratech.com
+- Official Website: https://www.krishoratech.com
+- Verified Socials:
+  - LinkedIn: https://www.linkedin.com/company/krishora
+  - Twitter/X: https://twitter.com/krishoratech
+  - GitHub: https://github.com/Krishora-Technologies
+  - Google Business: https://share.google/goVKZOyVYLjk7IN6R
 
-## Purpose
-Our mission is to operationalize AI for businesses, ensuring scalability, security, and real-world value.
+## Core Capabilities
+- **Custom LLM Development & Fine-Tuning**: Domain-specific fine-tuning (LoRA, QLoRA, DPO) of Llama 3.3, Mistral, and custom architectures.
+- **Enterprise RAG Pipelines**: Context-grounded semantic search using hybrid BM25 and dense vector embeddings (pgvector, Qdrant, Pinecone).
+- **Autonomous AI Agents & Swarms**: Multi-agent task execution systems built with LangGraph, deterministic guardrails, and self-evaluating workflows.
+- **AI Chatbots & WhatsApp Automation**: Multilingual conversational agents (English, Hindi, Marathi) for customer support, lead qualification, and internal ops.
+- **AI Voice Agents**: Sub-second conversational voice bots for inbound and outbound customer interaction.
+- **Data Engineering for AI**: Scalable ETL pipelines, automated data labeling, and vector database indexing.
+- **AI Observability & Evaluation**: Real-time hallucination detection, prompt regression testing, and token usage analytics.
 
-## Contact
-- Website: https://www.krishoratech.com
-- GitHub: https://github.com/Krishora-Technologies
-- Location: India (Serving Worldwide)
+## Canonical Pages & Navigation
+- [Krishora Home](https://www.krishoratech.com/): Official homepage with full service overview.
+- [About Krishora](https://www.krishoratech.com/#about): Philosophy, founding engineering principles, and operational values.
+- [Capabilities & Services](https://www.krishoratech.com/#services): Detailed capabilities and architecture design.
+- [Our Process](https://www.krishoratech.com/#process): 4-step engineering framework from use-case design to deployment.
+- [Engineering Insights](https://www.krishoratech.com/blog): Technical blueprints, tutorials, and case studies.
+- [Start a Project](https://www.krishoratech.com/#contact): Direct contact and technical audit requests.
 
-## Sections
-- [About](https://www.krishoratech.com/#about)
-- [Services](https://www.krishoratech.com/#services)
-- [Contact](https://www.krishoratech.com/#contact)
+## Regional Hubs & Localized Services
+- [AI Automation Agency Mumbai](https://www.krishoratech.com/ai-automation-agency-mumbai): Services for BKC, Nariman Point, Andheri, and Lower Parel.
+- [LLM Development Company Mumbai](https://www.krishoratech.com/llm-development-company-mumbai): Private model development and fine-tuning.
+- [AI Automation Agency Thane](https://www.krishoratech.com/ai-automation-agency-thane): Manufacturing and logistics automation for Wagle Estate.
+- [AI Automation Agency Navi Mumbai](https://www.krishoratech.com/ai-automation-agency-navi-mumbai): Tech park solutions for Airoli Mindspace and Vashi.
+- [AI Automation Agency Pune](https://www.krishoratech.com/ai-automation-agency-pune): SaaS and IT copilot engineering for Hinjewadi and Kharadi.
+- [AI Automation Agency Bangalore](https://www.krishoratech.com/ai-automation-agency-bangalore): Next-gen foundation systems for Bangalore tech scaleups.
+- [Social Media Marketing Agency Mumbai](https://www.krishoratech.com/social-media-marketing-agency-mumbai): AI-driven audience intelligence and growth.
+
+## Machine-Readable Resources
+- Full Knowledge Bundle: https://www.krishoratech.com/llms-full.txt
+- Pricing & Engagement Models: https://www.krishoratech.com/pricing.md
+- XML Sitemap: https://www.krishoratech.com/sitemap.xml
+- Robots Directives: https://www.krishoratech.com/robots.txt

@@ -1,13 +1,13 @@
 "use client";
+import gsap from "gsap";
+import { ScrollTrigger } from "gsap/ScrollTrigger";
 import {
+  startTransition,
+  useCallback,
   useEffect,
   useRef,
   useState,
-  useCallback,
-  startTransition,
 } from "react";
-import gsap from "gsap";
-import { ScrollTrigger } from "gsap/ScrollTrigger";
 
 // const SERVICES = [
 //   {
@@ -527,11 +527,20 @@ export default function ServicesSection() {
           {SERVICES.map((s, i) => (
             <div
               key={s.id}
+              id={`service-card-${s.id}`}
               ref={(el) => {
                 cardsRef.current[i] = el;
               }}
               className={`kr-service-card ${s.colSpan} ${flippedId === s.id ? "is-flipped" : ""}`}
               onClick={() => handleCardClick(s.id)}
+              onKeyDown={(e) => {
+                if (e.key === "Enter" || e.key === " ") {
+                  handleCardClick(s.id);
+                }
+              }}
+              tabIndex={0}
+              role="button"
+              aria-label={`Learn more about ${s.label}`}
             >
               <div className="kr-service-card__inner">
                 {/* Front of card */}

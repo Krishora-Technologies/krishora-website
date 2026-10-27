@@ -1,7 +1,7 @@
 "use client";
-import { useEffect, useRef } from "react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
+import { useEffect, useRef } from "react";
 
 export default function BannerSection() {
   const sectionRef = useRef<HTMLElement>(null);
@@ -17,10 +17,6 @@ export default function BannerSection() {
 
     const ctx = gsap.context(() => {
       // Initial set
-      gsap.set(el.querySelectorAll(".kr-banner__eyebrow"), {
-        y: 20,
-        opacity: 0,
-      });
       gsap.set(el.querySelectorAll(".kr-banner__headline span"), { y: "110%" });
       gsap.set(el.querySelector(".kr-banner__sub"), { y: 20, opacity: 0 });
       gsap.set(el.querySelectorAll(".kr-banner__cta a"), { y: 20, opacity: 0 });
@@ -40,50 +36,40 @@ export default function BannerSection() {
       tl.to(el.querySelectorAll(".kr-banner__orb"), {
         scale: 1,
         opacity: 1,
-        duration: 1.2,
-        stagger: 0.15,
-        ease: "elastic.out(1, 0.5)",
+        duration: 0.9,
+        stagger: 0.1,
+        ease: "power2.out",
       })
-        .to(
-          el.querySelector(".kr-banner__eyebrow"),
-          {
-            y: 0,
-            opacity: 1,
-            duration: 0.6,
-            ease: "power3.out",
-          },
-          "-=0.8",
-        )
         .to(
           el.querySelectorAll(".kr-banner__headline span"),
           {
             y: 0,
-            duration: 0.9,
-            stagger: 0.08,
+            duration: 0.65,
+            stagger: 0.04,
             ease: "power3.out",
           },
-          "-=0.4",
+          0.1,
         )
         .to(
           el.querySelector(".kr-banner__sub"),
           {
             y: 0,
             opacity: 1,
-            duration: 0.7,
+            duration: 0.5,
             ease: "power2.out",
           },
-          "-=0.5",
+          "-=0.3",
         )
         .to(
           el.querySelectorAll(".kr-banner__cta a"),
           {
             y: 0,
             opacity: 1,
-            duration: 0.5,
-            stagger: 0.1,
+            duration: 0.45,
+            stagger: 0.08,
             ease: "power2.out",
           },
-          "-=0.4",
+          "-=0.25",
         );
 
       // Continuous orb float

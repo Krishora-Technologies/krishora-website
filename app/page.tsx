@@ -3,13 +3,12 @@ import HomeClient from "@/components/HomeClient";
 import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title:
-    "Krishora Technologies | Premier AI Automation & LLM Development Studio",
+  title: "Krishora Technologies | AI Automation & LLM Studio",
   description:
-    "Transform your business with production-grade AI systems. We specialize in custom LLM development, RAG pipelines, AI agents, and enterprise automation solutions.",
+    "Deploy custom LLM systems, AI agents, and RAG pipelines. Krishora Technologies builds production AI automation to scale your business workflows seamlessly.",
   keywords: [
     "AI automation studio",
-    "LLM development agency",
+    "LLM development agency Mumbai",
     "Custom AI agents",
     "Enterprise AI solutions",
     "RAG development",
@@ -22,9 +21,9 @@ export const metadata: Metadata = {
     canonical: SITE_URL,
   },
   openGraph: {
-    title: "Krishora Technologies | AI Automation Experts",
+    title: "Krishora Technologies | AI Automation & LLM Studio",
     description:
-      "Building the future of intelligent business systems. Custom LLM and AI automation services.",
+      "Deploy custom LLM systems, AI agents, and RAG pipelines. Production AI solutions engineered for scale.",
     url: SITE_URL,
     siteName: "Krishora Technologies",
     images: [{ url: "/og-image.jpg" }],

@@ -1,16 +1,17 @@
 "use client";
-import { useState, useEffect, useRef } from "react";
 import gsap from "gsap";
-import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { ScrollToPlugin } from "gsap/ScrollToPlugin";
-
-import HeroSection from "@/components/HeroSection";
-import BannerSection from "@/components/BannerSection";
+import { ScrollTrigger } from "gsap/ScrollTrigger";
+import { useEffect } from "react";
 import AboutSection from "@/components/AboutSection";
-import TechStackMarquee from "@/components/TechStackMarquee";
-import ServicesSection from "@/components/ServicesSection";
-import ProcessSection from "@/components/ProcessSection";
+import BannerSection from "@/components/BannerSection";
 import ContactSection from "@/components/ContactSection";
+import DirectAnswerBlock from "@/components/DirectAnswerBlock";
+import FAQSection from "@/components/FAQSection";
+import HeroSection from "@/components/HeroSection";
+import ProcessSection from "@/components/ProcessSection";
+import ServicesSection from "@/components/ServicesSection";
+import TechStackMarquee from "@/components/TechStackMarquee";
 
 gsap.registerPlugin(ScrollTrigger, ScrollToPlugin);
 
@@ -32,16 +33,19 @@ export default function HomeClient() {
   }, []);
 
   return (
-    <>
-      <main id="main-content">
-        <HeroSection />
-        <BannerSection />
-        <AboutSection />
-        <TechStackMarquee />
-        <ServicesSection />
-        <ProcessSection />
-        <ContactSection />
-      </main>
-    </>
+    <main id="main-content">
+      <HeroSection />
+      <BannerSection />
+      <DirectAnswerBlock
+        question="What is Krishora Technologies?"
+        answer="Krishora Technologies is the premier AI automation and LLM development studio based in Mumbai, India. Operating across the Mumbai Metropolitan Region, we architect enterprise-grade AI copilots, custom RAG search pipelines, and autonomous agent swarms. Our production systems automate mission-critical workflows, eliminate costly operational delays, and deliver measurable ROI for modern enterprises worldwide."
+      />
+      <AboutSection />
+      <TechStackMarquee />
+      <ServicesSection />
+      <ProcessSection />
+      <FAQSection />
+      <ContactSection />
+    </main>
   );
 }

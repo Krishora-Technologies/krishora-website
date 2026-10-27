@@ -1,9 +1,7 @@
 "use client";
-import { useEffect, useRef } from "react";
-import Image from "next/image";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
-import SplitFlapReveal from "./SplitFlapReveal";
+import { useEffect, useRef } from "react";
 
 export default function HeroSection() {
   const heroRef = useRef<HTMLElement>(null);
@@ -50,6 +48,7 @@ export default function HeroSection() {
         gsap.set(spinBgRef.current, {
           opacity: 0,
           scale: 0.4,
+          rotation: 0,
           willChange: "transform, opacity",
         });
       }
@@ -66,62 +65,67 @@ export default function HeroSection() {
         },
       });
 
-      // 1. Blur and fade out intro content (3D-Earth-main logic)
+      // 1. Blur and fade out intro content
       tl.to(
         introBlockRef.current,
         {
-          filter: "blur(40px)",
+          filter: "blur(30px)",
           autoAlpha: 0,
-          scale: 0.5,
-          duration: 2,
+          scale: 0.6,
+          duration: 1.2,
           ease: "power1.inOut",
         },
         "setting",
       )
-        // 2. Animate "KRISHORA" letters in while intro fades out
-        .to(
-          wrappers,
-          {
-            y: 0,
-            opacity: 1,
-            duration: 1.5,
-            stagger: 0.1,
-            ease: "power2.out",
-          },
-          "setting+=0.5",
-        )
-        // Animate the spinning background image in
+        // Animate the spinning background image in immediately as scroll starts
         .to(
           spinBgRef.current,
           {
             opacity: 1,
             scale: 1,
+            rotation: 180,
             duration: 1.5,
             ease: "power2.out",
           },
-          "setting+=0.5",
+          "setting",
         )
-        // 3. Move the navigation dock down at the exact same time
+        // 2. Animate "KRISHORA" letters in
         .to(
+          wrappers,
+          {
+            y: 0,
+            opacity: 1,
+            duration: 1.4,
+            stagger: 0.08,
+            ease: "power2.out",
+          },
+          "setting+=0.2",
+        );
+
+      // 3. Move the navigation dock down at the exact same time (if present)
+      if (navEl) {
+        tl.to(
           navEl,
           {
             top: "calc(100vh - 80px)",
-            duration: 1.5,
+            duration: 1.4,
             ease: "power2.out",
           },
-          "setting+=0.5",
-        )
-        // 4. Clip path reveal them (half fill)
-        .to(
-          solids,
-          {
-            "--clipPath": "inset(0% 0 0 0)",
-            duration: 1.5,
-            stagger: 0.1,
-            ease: "power1.inOut",
-          },
-          "setting+=0.8",
+          "setting+=0.2",
         );
+      }
+
+      // 4. Clip path reveal them (half fill)
+      tl.to(
+        solids,
+        {
+          "--clipPath": "inset(0% 0 0 0)",
+          duration: 1.2,
+          stagger: 0.08,
+          ease: "power1.inOut",
+        },
+        "setting+=0.5",
+      );
     }, el);
 
     return () => {
@@ -166,17 +170,19 @@ export default function HeroSection() {
             maxWidth: "800px",
           }}
         >
-          <h3
+          <h1
+            id="hero-main-h1"
             style={{
               fontFamily: "var(--font-display)",
               fontSize: "clamp(32px, 6vw, 100px)",
               fontWeight: 700,
               textTransform: "uppercase",
               lineHeight: 1.05,
+              margin: 0,
             }}
           >
             New Vision for Technologies
-          </h3>
+          </h1>
           <div style={{ paddingBottom: "14px", paddingTop: "4px" }}>
             {/* <SplitFlapReveal text="Intelligence. Engineered. Scalable." /> */}
           </div>
@@ -195,6 +201,7 @@ export default function HeroSection() {
           </p>
           <a
             href="#contact"
+            id="hero-get-started-cta"
             className="kr-hero__cta"
             style={{ marginTop: "16px", opacity: 1, transform: "none" }}
           >
@@ -234,34 +241,52 @@ export default function HeroSection() {
             className="kr-spin-bg"
             style={{
               position: "absolute",
-              zIndex: -1,
+              zIndex: 1,
               width: "clamp(320px, 50vw, 680px)",
               height: "clamp(320px, 50vw, 680px)",
               display: "flex",
               alignItems: "center",
               justifyContent: "center",
               opacity: 0,
+              pointerEvents: "none",
             }}
           >
-            <Image
-              src="/krishora-spin.png"
-              alt="Krishora Spin Element"
-              fill
-              sizes="(max-width: 768px) 70vw, 50vw"
-              priority
-              style={{ objectFit: "contain" }}
-              onLoad={() => ScrollTrigger.refresh()}
-            />
+            <picture
+              style={{
+                width: "100%",
+                height: "100%",
+                display: "flex",
+                alignItems: "center",
+                justifyContent: "center",
+              }}
+            >
+              <source srcSet="/krishora-spin-opt.webp" type="image/webp" />
+              <img
+                src="/krishora-spin-opt.png"
+                alt="Krishora 3D Dynamic AI Core Visual"
+                width={680}
+                height={680}
+                style={{
+                  width: "100%",
+                  height: "100%",
+                  objectFit: "contain",
+                  display: "block",
+                  filter: "drop-shadow(0 0 35px rgba(168, 85, 247, 0.5))",
+                }}
+              />
+            </picture>
           </div>
           <div
             ref={nameRef}
             className="kr-hero__name"
+            role="img"
             aria-label="Krishora"
             style={{
               display: "flex",
               gap: "clamp(1px, 0.4vw, 5px)",
               flexWrap: "nowrap",
               position: "relative",
+              zIndex: 2,
             }}
           >
             {nameLetters.map((char, i) => (

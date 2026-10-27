@@ -4,26 +4,30 @@ import Script from "next/script";
 import "../styles/main.css";
 import "../styles/krishora.css";
 
-import { SITE_URL } from "@/lib/site";
+import { BRAND, SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
-  title:
-    "Krishora Technologies Pvt Ltd | AI Automation, LLM Development & Smart App Solutions",
+  title: {
+    default: "Krishora Technologies | AI Automation & LLM Studio",
+    template: "%s | Krishora Technologies",
+  },
   description:
-    "Krishora Technologies Pvt Ltd is a leading AI-powered technology company specializing in AI automation systems, LLM development, custom app development, and intelligent business solutions. We build scalable, smart, and future-ready AI systems to automate workflows, enhance productivity, and drive digital transformation for businesses worldwide.",
+    "Krishora Technologies builds production-grade AI automation, custom LLMs, and smart software systems to streamline enterprise workflows and drive growth.",
   keywords: [
-    "AI automation company",
-    "LLM development company",
-    "AI app development",
-    "machine learning solutions",
-    "business process automation AI",
-    "custom AI software development",
-    "generative AI solutions",
-    "chatbot development AI",
-    "AI SaaS development",
+    "AI automation company Mumbai",
+    "LLM development company India",
+    "Enterprise AI solutions",
+    "RAG development studio",
+    "Custom AI software development",
+    "Autonomous AI agents",
+    "Business workflow automation",
+    "Generative AI consulting",
   ],
-  authors: [{ name: "Krishora Technologies" }],
+  authors: [{ name: "Krishora Technologies", url: SITE_URL }],
+  alternates: {
+    canonical: SITE_URL,
+  },
   icons: {
     icon: [
       { url: "/favicon.ico", sizes: "any" },
@@ -33,10 +37,9 @@ export const metadata: Metadata = {
     apple: "/apple-icon.png",
   },
   openGraph: {
-    title:
-      "Krishora Technologies | AI Automation & LLM Experts Building Future-Ready Apps",
+    title: "Krishora Technologies | AI Automation & LLM Studio",
     description:
-      "Transform your business with Krishora Technologies. We create advanced AI automation systems, powerful LLM-based solutions, and scalable mobile & web apps designed for growth, efficiency, and innovation.",
+      "Production-grade AI systems, custom LLMs, and intelligent automation engineered to scale business workflows.",
     url: SITE_URL,
     siteName: "Krishora Technologies",
     images: [
@@ -44,7 +47,7 @@ export const metadata: Metadata = {
         url: "/og-image.jpg",
         width: 1200,
         height: 630,
-        alt: "Krishora Technologies AI Solutions",
+        alt: "Krishora Technologies - AI Automation & LLM Studio",
       },
     ],
     locale: "en_US",
@@ -52,9 +55,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Krishora Technologies | AI Automation & LLM Experts",
+    title: "Krishora Technologies | AI Automation & LLM Studio",
     description:
-      "Transform your business with Krishora Technologies. Advanced AI automation and LLM-based solutions.",
+      "Production-grade AI systems, custom LLMs, and intelligent automation engineered to scale business workflows.",
     images: ["/og-image.jpg"],
   },
   robots: {
@@ -78,6 +81,110 @@ export default function RootLayout({
 }: Readonly<{
   children: React.ReactNode;
 }>) {
+  const globalSchema = {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": ["Organization", "LocalBusiness", "SoftwareCompany"],
+        "@id": `${SITE_URL}/#organization`,
+        name: BRAND.name,
+        alternateName: BRAND.shortName,
+        legalName: BRAND.legalName,
+        url: SITE_URL,
+        logo: `${SITE_URL}/logo.png`,
+        image: `${SITE_URL}/og-image.jpg`,
+        description:
+          "Krishora Technologies is a premier AI automation and custom LLM development studio based in Mumbai, India. We architect production-grade AI systems, enterprise RAG pipelines, and autonomous workflows.",
+        disambiguatingDescription: BRAND.disambiguatingDescription,
+        telephone: BRAND.phone,
+        email: BRAND.email,
+        priceRange: "$$",
+        address: {
+          "@type": "PostalAddress",
+          streetAddress: BRAND.address.street,
+          addressLocality: BRAND.address.city,
+          addressRegion: BRAND.address.state,
+          postalCode: BRAND.address.postalCode,
+          addressCountry: BRAND.address.country,
+        },
+        geo: {
+          "@type": "GeoCoordinates",
+          latitude: BRAND.geo.latitude,
+          longitude: BRAND.geo.longitude,
+        },
+        openingHoursSpecification: [
+          {
+            "@type": "OpeningHoursSpecification",
+            dayOfWeek: [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday",
+              "Saturday",
+            ],
+            opens: "09:00",
+            closes: "19:00",
+          },
+        ],
+        contactPoint: {
+          "@type": "ContactPoint",
+          telephone: BRAND.phone,
+          contactType: "customer service",
+          areaServed: "Worldwide",
+          availableLanguage: ["en", "hi", "mr"],
+        },
+        sameAs: BRAND.socials,
+      },
+      {
+        "@type": "WebSite",
+        "@id": `${SITE_URL}/#website`,
+        url: SITE_URL,
+        name: "Krishora Technologies",
+        description: "Premier AI Automation & LLM Development Studio",
+        publisher: {
+          "@id": `${SITE_URL}/#organization`,
+        },
+      },
+      {
+        "@type": "Service",
+        "@id": `${SITE_URL}/#service-llm`,
+        serviceType: "Custom LLM Application Development",
+        name: "Custom LLM Development & Fine-Tuning",
+        provider: { "@id": `${SITE_URL}/#organization` },
+        description:
+          "Domain-specific Large Language Model fine-tuning (LoRA/QLoRA), private hosting, and high-throughput inference optimization.",
+      },
+      {
+        "@type": "Service",
+        "@id": `${SITE_URL}/#service-automation`,
+        serviceType: "Enterprise AI Automation Systems",
+        name: "AI Workflow & Business Process Automation",
+        provider: { "@id": `${SITE_URL}/#organization` },
+        description:
+          "End-to-end intelligent automation pipelines connecting ERPs, databases, and customer communication channels.",
+      },
+      {
+        "@type": "Service",
+        "@id": `${SITE_URL}/#service-rag`,
+        serviceType: "Retrieval-Augmented Generation (RAG)",
+        name: "Enterprise RAG & Semantic Vector Search",
+        provider: { "@id": `${SITE_URL}/#organization` },
+        description:
+          "Context-aware enterprise search pipelines with hybrid BM25 and dense vector retrieval, eliminating model hallucinations.",
+      },
+      {
+        "@type": "Service",
+        "@id": `${SITE_URL}/#service-agents`,
+        serviceType: "Autonomous AI Agents",
+        name: "Autonomous AI Agents & Swarms",
+        provider: { "@id": `${SITE_URL}/#organization` },
+        description:
+          "Multi-agent autonomous systems for multi-step reasoning, automated decision-making, and self-healing task execution.",
+      },
+    ],
+  };
+
   return (
     <html lang="en" suppressHydrationWarning>
       <head>
@@ -96,59 +203,11 @@ export default function RootLayout({
           href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
         />
         <Script
-          id="schema-org"
+          id="schema-org-global"
           type="application/ld+json"
           strategy="afterInteractive"
           dangerouslySetInnerHTML={{
-            __html: JSON.stringify({
-              "@context": "https://schema.org",
-              "@graph": [
-                {
-                  "@type": ["Organization", "LocalBusiness", "SoftwareCompany"],
-                  "@id": `${SITE_URL}/#organization`,
-                  name: "Krishora Technologies PVT. LTD.",
-                  url: SITE_URL,
-                  logo: `${SITE_URL}/logo.png`,
-                  description:
-                    "Krishora Technologies is a premier AI automation and LLM development studio specializing in custom smart solutions. Recognized as the best software agency in Mumbai, India.",
-                  address: {
-                    "@type": "PostalAddress",
-                    addressLocality: "Mumbai",
-                    addressRegion: "Maharashtra",
-                    addressCountry: "India",
-                  },
-                  contactPoint: {
-                    "@type": "ContactPoint",
-                    telephone: "+91-8108181629",
-                    contactType: "sales",
-                    areaServed: "Worldwide",
-                    availableLanguage: ["en", "hi"],
-                  },
-                  sameAs: [
-                    "https://share.google/goVKZOyVYLjk7IN6R",
-                    "https://linkedin.com/company/krishora",
-                    "https://twitter.com/krishoratech",
-                    "https://github.com/Krishora-Technologies",
-                  ],
-                },
-                {
-                  "@type": "WebSite",
-                  "@id": `${SITE_URL}/#website`,
-                  url: SITE_URL,
-                  name: "Krishora Technologies",
-                  publisher: {
-                    "@id": `${SITE_URL}/#organization`,
-                  },
-                },
-                {
-                  "@type": "Service",
-                  serviceType: "AI Automation & LLM Development",
-                  provider: { "@id": `${SITE_URL}/#organization` },
-                  description:
-                    "Custom LLM development, AI-powered automation, and smart application solutions for businesses.",
-                },
-              ],
-            }),
+            __html: JSON.stringify(globalSchema),
           }}
         />
       </head>

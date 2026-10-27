@@ -1,8 +1,8 @@
 "use client";
-import { useState, useEffect, useRef } from "react";
+import gsap from "gsap";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import gsap from "gsap";
+import { useEffect, useRef, useState } from "react";
 
 export default function GlobalNav() {
   const navRef = useRef<HTMLElement>(null);
@@ -88,6 +88,7 @@ export default function GlobalNav() {
       <nav ref={navRef} className="kr-nav" aria-label="Main navigation">
         <Link
           href="/#home"
+          id="global-nav-logo"
           onClick={(e) => handleNavClick(e, "#home")}
           className={`kr-nav__logo ${activeSection === "home" && isHomePage ? "active" : ""}`}
         >
@@ -98,6 +99,7 @@ export default function GlobalNav() {
         <div className="kr-nav__links">
           <Link
             href="/#about"
+            id="global-nav-about"
             onClick={(e) => handleNavClick(e, "#about")}
             className={activeSection === "about" && isHomePage ? "active" : ""}
           >
@@ -105,6 +107,7 @@ export default function GlobalNav() {
           </Link>
           <Link
             href="/#services"
+            id="global-nav-services"
             onClick={(e) => handleNavClick(e, "#services")}
             className={
               activeSection === "services" && isHomePage ? "active" : ""
@@ -112,11 +115,16 @@ export default function GlobalNav() {
           >
             Services
           </Link>
-          <Link href="/blog" className={isBlogPage ? "active" : ""}>
+          <Link
+            href="/blog"
+            id="global-nav-blog"
+            className={isBlogPage ? "active" : ""}
+          >
             Blogs
           </Link>
           <Link
             href="/#contact"
+            id="global-nav-contact"
             onClick={(e) => handleNavClick(e, "#contact")}
             className={
               activeSection === "contact" && isHomePage ? "active" : ""
