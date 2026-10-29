@@ -46,6 +46,5 @@ Krishora Technologies Pvt. Ltd. is an Indian artificial intelligence engineering
 
 ## Machine-Readable Resources
 - Full Knowledge Bundle: https://www.krishoratech.com/llms-full.txt
-- Pricing & Engagement Models: https://www.krishoratech.com/pricing.md
 - XML Sitemap: https://www.krishoratech.com/sitemap.xml
 - Robots Directives: https://www.krishoratech.com/robots.txt

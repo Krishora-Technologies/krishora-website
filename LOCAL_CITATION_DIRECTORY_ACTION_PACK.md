@@ -47,8 +47,8 @@ To achieve and dominate the **Google Maps Local 3-Pack** in Mumbai, Thane, and N
   3. `Internet marketing service`
   4. `Corporate office`
 
-### Custom Services Setup (Zero-Pricing Strategy)
-Google Business Profile prioritizes listings with granular, keyword-dense services. Add these itemized services under your profile (leave price set to zero or "Free Consultation" to drive phone calls and website clicks):
+### Custom Services Setup
+Google Business Profile prioritizes listings with granular, keyword-dense services. Add these itemized services under your profile to drive phone inquiries and direct website consultation requests:
 
 1. **Custom LLM Application Development**
    - *Description*: Engineering domain-adapted Large Language Models (Meta Llama 3.3, Mistral, custom architectures) fine-tuned with LoRA/QLoRA on proprietary enterprise documents. Hosted on private on-premise or cloud VPCs with sub-second latency.

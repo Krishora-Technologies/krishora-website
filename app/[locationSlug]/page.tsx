@@ -88,7 +88,6 @@ export default async function LocationPage({
     email: BRAND.email,
     logo: `${SITE_URL}/logo.png`,
     image: `${SITE_URL}/og-image.jpg`,
-    priceRange: "$$",
     description: page.metaDescription,
     disambiguatingDescription: BRAND.disambiguatingDescription,
     address: {

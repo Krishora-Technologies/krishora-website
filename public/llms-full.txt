@@ -102,8 +102,8 @@ Krishora follows a strict 4-phase production methodology:
 ### Q3: Can Krishora deploy AI models on-premise for sensitive banking or healthcare data?
 **Answer**: Yes. Krishora specializes in private, air-gapped deployments using quantized open-source models (such as Llama 3.3 and Mistral) on client-owned GPU clusters or private VPCs. No client data is ever transmitted to public model providers or used for foundation model training, ensuring 100% compliance with Indian DPDP (Digital Personal Data Protection) Act and international privacy standards.
 
-### Q4: How much does an enterprise AI automation project typically cost?
-**Answer**: Krishora operates on transparent, milestone-driven engagement models. A production Proof-of-Concept (PoC) typically ranges from $3,500 to $7,500 (₹3L–₹6L), while end-to-end enterprise LLM systems and custom multi-agent workflows range from $10,000 to $35,000+ depending on model fine-tuning requirements, data pipeline complexity, and SLA guarantees.
+### Q4: How does Krishora scope enterprise AI automation projects?
+**Answer**: Krishora scopes every project individually based on technical complexity, architectural requirements, data security constraints, and service level agreements (SLAs). We offer milestone-driven deliverables and dedicated engineering retainers tailored to each client's specific operational needs. Contact our engineering team for a customized technical evaluation and proposal.
 
 ### Q5: What industries does Krishora Technologies serve?
 **Answer**: Krishora serves BFSI (Banking, Financial Services & Insurance), Supply Chain & Logistics, Enterprise SaaS, Healthcare & Diagnostics, Legal Services, and Real Estate across India, the United States, the UK, and the Middle East.
@@ -129,5 +129,4 @@ Krishora follows a strict 4-phase production methodology:
 - Navi Mumbai Hub: `https://www.krishoratech.com/ai-automation-agency-navi-mumbai`
 - Pune Hub: `https://www.krishoratech.com/ai-automation-agency-pune`
 - Bangalore Hub: `https://www.krishoratech.com/ai-automation-agency-bangalore`
-- Machine-Readable Pricing: `https://www.krishoratech.com/pricing.md`
 - Sitemap XML: `https://www.krishoratech.com/sitemap.xml`

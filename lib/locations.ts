@@ -271,7 +271,7 @@ export const LOCATION_PAGES: LocationPageData[] = [
       metrics: [
         "76% first-contact resolution for infrastructure tickets",
         "Average response time dropped from 14 minutes to 12 seconds",
-        "Saved over $120,000 annually in night-shift operational overhead",
+        "Over 75% reduction in night-shift operational overhead",
       ],
     },
     faqs: [

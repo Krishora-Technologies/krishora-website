@@ -98,7 +98,6 @@ export default function RootLayout({
         disambiguatingDescription: BRAND.disambiguatingDescription,
         telephone: BRAND.phone,
         email: BRAND.email,
-        priceRange: "$$",
         address: {
           "@type": "PostalAddress",
           streetAddress: BRAND.address.street,
