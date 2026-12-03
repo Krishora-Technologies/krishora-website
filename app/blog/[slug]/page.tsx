@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import Script from "next/script";
 import ReactMarkdown from "react-markdown";
 import remarkGfm from "remark-gfm";
+import BlogProjectForm from "@/components/BlogProjectForm";
 import { type BlogPost, getAllPosts, getPostBySlug } from "@/lib/blog";
 import { getAllLocationPages } from "@/lib/locations";
 import "../../../styles/pages/landing.css";
@@ -428,57 +429,10 @@ export default async function BlogPostPage({
             </div>
           </div>
 
-          <div
-            style={{
-              textAlign: "center",
-              padding: "36px 32px",
-              backgroundColor: "var(--bg-secondary, #f0f5ff)",
-              borderRadius: "18px",
-              border: "1px solid rgba(37, 99, 235, 0.2)",
-              boxShadow: "0 8px 25px rgba(37, 99, 235, 0.06)",
-            }}
-          >
-            <h3
-              style={{
-                fontSize: "1.5rem",
-                color: "#0f172a",
-                marginBottom: "10px",
-                fontWeight: 700,
-                fontFamily: "var(--font-display, 'Oswald', sans-serif)",
-              }}
-            >
-              Ready to Build Intelligent AI Systems?
-            </h3>
-            <p
-              style={{
-                color: "#475569",
-                fontSize: "1.05rem",
-                marginBottom: "22px",
-                maxWidth: "600px",
-                margin: "0 auto 22px auto",
-              }}
-            >
-              Our engineering studio helps enterprises design custom LLMs, RAG
-              pipelines, and automated workflows.
-            </p>
-            <Link
-              href="/#contact"
-              id="blog-post-contact-cta"
-              style={{
-                display: "inline-block",
-                padding: "14px 32px",
-                backgroundColor: "var(--accent-1, #2563eb)",
-                color: "#ffffff",
-                fontWeight: 600,
-                borderRadius: "50px",
-                textDecoration: "none",
-                boxShadow: "0 4px 15px rgba(37, 99, 235, 0.3)",
-                transition: "all 0.2s ease",
-              }}
-            >
-              Discuss Your Project With Us &rarr;
-            </Link>
-          </div>
+          <BlogProjectForm
+            slug={resolvedParams.slug}
+            articleTitle={post.title}
+          />
         </section>
       </article>
     </main>

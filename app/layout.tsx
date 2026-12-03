@@ -74,6 +74,7 @@ export const metadata: Metadata = {
 };
 
 import CustomCursor from "@/components/CustomCursor";
+import FloatingWhatsApp from "@/components/FloatingWhatsApp";
 import GlobalNav from "@/components/GlobalNav";
 
 export default function RootLayout({
@@ -214,6 +215,7 @@ export default function RootLayout({
         <CustomCursor />
         <GlobalNav />
         {children}
+        <FloatingWhatsApp />
       </body>
     </html>
   );

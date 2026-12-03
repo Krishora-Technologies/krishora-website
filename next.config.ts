@@ -15,6 +15,21 @@ const nextConfig: NextConfig = {
     },
   },
   reactCompiler: true,
+  async redirects() {
+    return [
+      {
+        source: "/:path*",
+        has: [
+          {
+            type: "host",
+            value: "krishoratech.com",
+          },
+        ],
+        destination: "https://www.krishoratech.com/:path*",
+        permanent: true,
+      },
+    ];
+  },
 };
 
 export default nextConfig;
