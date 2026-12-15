@@ -10,7 +10,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
     default: "Krishora Technologies | AI Automation & LLM Studio",
-    template: "%s | Krishora Technologies",
+    template: "%s | Krishora",
   },
   description:
     "Krishora Technologies builds production-grade AI automation, custom LLMs, and smart software systems to streamline enterprise workflows and drive growth.",
@@ -89,9 +89,10 @@ export default function RootLayout({
         "@type": ["Organization", "LocalBusiness", "SoftwareCompany"],
         "@id": `${SITE_URL}/#organization`,
         name: BRAND.name,
-        alternateName: BRAND.shortName,
+        alternateName: ["Krishora", "Krishora Technologies", "Krishora Tech"],
         legalName: BRAND.legalName,
         url: SITE_URL,
+        hasMap: BRAND.mapsUrl,
         logo: `${SITE_URL}/logo.png`,
         image: `${SITE_URL}/og-image.jpg`,
         description:
@@ -141,6 +142,7 @@ export default function RootLayout({
         "@id": `${SITE_URL}/#website`,
         url: SITE_URL,
         name: "Krishora Technologies",
+        alternateName: ["Krishora", "Krishora Tech"],
         description: "Premier AI Automation & LLM Development Studio",
         publisher: {
           "@id": `${SITE_URL}/#organization`,

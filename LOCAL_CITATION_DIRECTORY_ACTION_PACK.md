@@ -11,15 +11,15 @@ This record represents the **single source of truth** for all digital profiles, 
 |---|---|---|
 | **Exact Legal Name** | **Krishora Technologies Private Limited** | Use on legal/B2B registries (MCA, IndiaMart, TradeIndia) |
 | **Trading / Brand Name** | **Krishora Technologies** | Use on public search profiles (GBP, Bing Places, Apple Maps) |
-| **Street Address** | Bandra Kurla Complex (BKC) & Wagle Estate IT Corridor | Verified Primary Physical & Operational Hub |
-| **City** | Mumbai | Greater Mumbai / Thane MMR |
+| **Street Address** | Jaywant Niwas, 203, Star Colony, Gandhi Nagar | Verified Google Business Profile Address |
+| **City** | Dombivli | Dombivli East / Kalyan / Thane MMR |
 | **State** | Maharashtra | State jurisdiction |
-| **Postal Code** | 400051 | Primary BKC postal zone |
+| **Postal Code** | 421204 | Verified GBP postal zone |
 | **Country** | India (IN) | — |
-| **Official Phone** | **+91-8108181629** | Primary direct business & WhatsApp line |
+| **Official Phone** | **+91 79777 57177** | Primary direct business & WhatsApp line |
 | **Official Email** | **contact@krishoratech.com** | Domain-verified Google Workspace email |
 | **Official Website URL** | **https://www.krishoratech.com** | Always include https and canonical structure |
-| **Geo-Coordinates** | Latitude: `19.0760` / Longitude: `72.8777` | Coordinates matching Greater Mumbai center |
+| **Geo-Coordinates** | Latitude: `19.2056443` / Longitude: `73.0951973` | Coordinates matching verified Google Maps pin (`634W+73`) |
 | **Operating Hours** | Mon–Sat: 09:00 AM – 07:00 PM IST | 24/7 on-call monitoring for enterprise SLA clients |
 | **Year Established** | 2024 | — |
 | **Entity Description (Short)** | Premier AI automation, custom LLM development, and intelligent software engineering studio in Mumbai, India. | For directories with 100-character limits |
@@ -27,7 +27,7 @@ This record represents the **single source of truth** for all digital profiles, 
 
 ### Canonical Social & Knowledge Profile URLs
 - **Official Website**: `https://www.krishoratech.com`
-- **Google Maps Share URL**: `https://share.google/goVKZOyVYLjk7IN6R`
+- **Google Maps Profile URL**: `https://maps.app.goo.gl/7ctMKfN1zrNBNnMk8`
 - **LinkedIn Organization**: `https://www.linkedin.com/company/krishora`
 - **GitHub Organization**: `https://github.com/Krishora-Technologies`
 - **Twitter/X Profile**: `https://twitter.com/krishoratech`
@@ -83,7 +83,7 @@ Publish one post per week in rotation. Each post is optimized for Google Maps lo
 - **Title / Headline**: Case Study: Slashing Document Review Time by 94% with Private RAG
 - **Body Copy**:
   See how our Mumbai engineering team deployed an air-gapped LLM copilot for an investment advisory firm in BKC. By indexing over 80,000 regulatory documents and circulars with hybrid vector search, analyst turnaround dropped from 4 hours to just 8 minutes with 99.4% factual precision. Your enterprise data stays 100% private in your own cloud.
-- **Call-to-Action Button**: *Call Now* (Links to `+91-8108181629`)
+- **Call-to-Action Button**: *Call Now* (Links to `+91 79777 57177`)
 - **Destination URL**: `https://www.krishoratech.com/blog`
 - **Photo Asset**: High-resolution screenshot of the RAG benchmark metrics.
 

@@ -348,7 +348,7 @@ export default async function LocationPage({
               <span aria-hidden="true">&rarr;</span>
             </Link>
             <a
-              href={`tel:${BRAND.phone}`}
+              href={`tel:${BRAND.phone.replace(/\s+/g, "")}`}
               id="location-cta-call-btn"
               style={{
                 display: "inline-flex",

@@ -9,7 +9,7 @@
 - **Legal Entity Name**: Krishora Technologies Private Limited
 - **Trading & Brand Name**: Krishora Technologies / Krishora
 - **Incorporation & Foundation**: Founded 2024; Registered in Maharashtra, India.
-- **Headquarters Location**: Mumbai Metropolitan Region (MMR), Maharashtra, India.
+- **Headquarters Location**: Jaywant Niwas, 203, Star Colony, Gandhi Nagar, Dombivli East, Maharashtra 421204, India (Mumbai Metropolitan Region).
 - **Primary Regional Hubs**:
   - Bandra Kurla Complex (BKC) & Lower Parel, Mumbai
   - Wagle Industrial Estate & Ghodbunder Road, Thane
@@ -18,16 +18,14 @@
   - Whitefield & Koramangala, Bengaluru
 - **Official Website**: https://www.krishoratech.com
 - **Official Contact Email**: contact@krishoratech.com
-- **Direct Phone / WhatsApp**: +91-8108181629
+- **Direct Phone / WhatsApp**: +91 79777 57177
 - **Operating Hours**: Monday – Saturday, 09:00 – 19:00 IST (24/7 Monitoring for SLA Clients)
 - **Primary Domain Authority**: AI Systems Engineering, Large Language Models, Enterprise Automation.
 - **Disambiguating Description**: Krishora Technologies Pvt. Ltd. is an Indian AI software development and LLM engineering studio headquartered in Mumbai, Maharashtra, delivering custom generative AI models, autonomous agents, RAG architectures, and enterprise business process automation. It is distinct from legacy IT staffing firms or offshore generic BPOs.
 
 ### Verified Social & Entity Profiles (SameAs)
-- LinkedIn: https://www.linkedin.com/company/krishora
+- Google Business Profile (Maps): https://maps.app.goo.gl/7ctMKfN1zrNBNnMk8
 - GitHub: https://github.com/Krishora-Technologies
-- Twitter/X: https://twitter.com/krishoratech
-- Google Business Profile: https://share.google/goVKZOyVYLjk7IN6R
 
 ---
 

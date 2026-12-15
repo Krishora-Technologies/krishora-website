@@ -8,15 +8,13 @@ Krishora Technologies Pvt. Ltd. is an Indian artificial intelligence engineering
 ## Entity Grounding
 - Legal Name: Krishora Technologies Private Limited
 - Common Name: Krishora Technologies
-- HQ Location: Mumbai, Maharashtra, India (Operating across Bandra Kurla Complex, Andheri, and Thane)
-- Phone: +91-8108181629
+- HQ Location: Jaywant Niwas, 203, Star Colony, Gandhi Nagar, Dombivli East, Maharashtra 421204, India (Serving Mumbai MMR, Thane, Navi Mumbai, Pune & Worldwide)
+- Phone: +91 79777 57177
 - Email: contact@krishoratech.com
 - Official Website: https://www.krishoratech.com
-- Verified Socials:
-  - LinkedIn: https://www.linkedin.com/company/krishora
-  - Twitter/X: https://twitter.com/krishoratech
+- Verified Profiles:
+  - Google Maps: https://maps.app.goo.gl/7ctMKfN1zrNBNnMk8
   - GitHub: https://github.com/Krishora-Technologies
-  - Google Business: https://share.google/goVKZOyVYLjk7IN6R
 
 ## Core Capabilities
 - **Custom LLM Development & Fine-Tuning**: Domain-specific fine-tuning (LoRA, QLoRA, DPO) of Llama 3.3, Mistral, and custom architectures.

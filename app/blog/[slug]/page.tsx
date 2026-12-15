@@ -28,10 +28,10 @@ export async function generateMetadata({
     const post = getPostBySlug(resolvedParams.slug);
     const postUrl = getCanonicalUrl(`/blog/${resolvedParams.slug}`);
 
-    // Ensure title is high-CTR and under 60 characters
+    // Ensure final rendered title (with " | Krishora" suffix) is under 60 characters
     let cleanTitle = post.title;
-    if (cleanTitle.length > 55) {
-      cleanTitle = `${cleanTitle.slice(0, 52).trim()}...`;
+    if (cleanTitle.length > 48) {
+      cleanTitle = `${cleanTitle.slice(0, 45).trim()}...`;
     }
 
     // Ensure description is 140-155 characters

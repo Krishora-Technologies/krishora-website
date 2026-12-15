@@ -42,7 +42,7 @@ export const LOCATION_PAGES: LocationPageData[] = [
     state: "Maharashtra",
     postalCode: "400051",
     coordinates: { latitude: 19.076, longitude: 72.8777 },
-    title: "AI Automation Agency Mumbai | Krishora Technologies",
+    title: "AI Automation Agency Mumbai",
     metaDescription:
       "Partner with Mumbai's premier AI automation agency. Krishora builds custom LLMs, enterprise RAG pipelines, and automated workflows for scaling businesses.",
     h1: "Premier AI Automation & Custom LLM Agency in Mumbai",
@@ -116,7 +116,7 @@ export const LOCATION_PAGES: LocationPageData[] = [
     state: "Maharashtra",
     postalCode: "400051",
     coordinates: { latitude: 19.076, longitude: 72.8777 },
-    title: "LLM Development Company Mumbai | Krishora Tech",
+    title: "LLM Development Company Mumbai",
     metaDescription:
       "Enterprise LLM development company in Mumbai. Custom foundation models, fine-tuning, RAG systems, and AI agent engineering for high-growth firms.",
     h1: "Enterprise LLM Development Company in Mumbai",
@@ -178,7 +178,7 @@ export const LOCATION_PAGES: LocationPageData[] = [
     state: "Maharashtra",
     postalCode: "400604",
     coordinates: { latitude: 19.2183, longitude: 72.9781 },
-    title: "AI Automation Agency Thane | Krishora Technologies",
+    title: "AI Automation Agency Thane",
     metaDescription:
       "Top-rated AI automation agency in Thane. Streamline operations with custom LLM workflows, smart chatbots, and AI software for Thane businesses.",
     h1: "Leading AI Automation Agency in Thane & Dombivli",
@@ -240,7 +240,7 @@ export const LOCATION_PAGES: LocationPageData[] = [
     state: "Maharashtra",
     postalCode: "400703",
     coordinates: { latitude: 19.033, longitude: 73.0297 },
-    title: "AI Automation Agency Navi Mumbai | Krishora Tech",
+    title: "AI Automation Agency Navi Mumbai",
     metaDescription:
       "Premier AI automation agency in Navi Mumbai. Build scalable LLM apps, voice bots, and AI workflows for tech companies in Vashi, Airoli & Mahape.",
     h1: "Premier AI Automation Agency in Navi Mumbai",
@@ -290,7 +290,7 @@ export const LOCATION_PAGES: LocationPageData[] = [
     state: "Maharashtra",
     postalCode: "411057",
     coordinates: { latitude: 18.5204, longitude: 73.8567 },
-    title: "AI Automation Agency Pune | Krishora Technologies",
+    title: "AI Automation Agency Pune",
     metaDescription:
       "Premier AI automation agency in Pune. Custom LLM development, RAG systems, and AI workflows for technology companies in Hinjewadi, Kharadi & Baner.",
     h1: "Enterprise AI Automation & LLM Studio in Pune",
@@ -346,7 +346,7 @@ export const LOCATION_PAGES: LocationPageData[] = [
     state: "Karnataka",
     postalCode: "560001",
     coordinates: { latitude: 12.9716, longitude: 77.5946 },
-    title: "AI Automation Agency Bangalore | Krishora Tech",
+    title: "AI Automation Agency Bangalore",
     metaDescription:
       "Top AI automation agency in Bangalore. Custom LLM development, RAG systems, and AI agent engineering for high-growth tech firms in Indiranagar & HSR.",
     h1: "Next-Gen AI Automation & LLM Studio for Bangalore",
@@ -396,7 +396,7 @@ export const LOCATION_PAGES: LocationPageData[] = [
     state: "Maharashtra",
     postalCode: "400051",
     coordinates: { latitude: 19.076, longitude: 72.8777 },
-    title: "Social Media Marketing Agency Mumbai | Krishora",
+    title: "Social Media Marketing Agency Mumbai",
     metaDescription:
       "AI-driven social media marketing agency in Mumbai. We combine automated content generation, audience analytics, and high-ROI digital campaigns.",
     h1: "AI-Driven Social Media Marketing Agency in Mumbai",
@@ -452,9 +452,9 @@ export const LOCATION_PAGES: LocationPageData[] = [
     state: "Maharashtra",
     postalCode: "400604",
     coordinates: { latitude: 19.2183, longitude: 72.9781 },
-    title: "Social Media Marketing Agency Thane | Krishora",
+    title: "Social Media Marketing Agency Thane",
     metaDescription:
-      "Top social media marketing agency in Thane. AI-powered content strategy, performance ads, and local brand growth for Thane businesses.",
+      "Top social media marketing agency in Thane. AI-powered content strategy, performance ads, and hyper-local brand growth for Thane & MMR businesses.",
     h1: "Strategic Social Media Marketing Agency in Thane",
     heroSub:
       "Driving brand awareness, customer loyalty, and direct conversions for businesses across Thane, Mulund, and Ghodbunder Road.",

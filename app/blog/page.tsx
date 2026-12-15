@@ -6,7 +6,7 @@ import "../../styles/pages/landing.css";
 import { getCanonicalUrl, SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "AI & Software Engineering Insights | Krishora",
+  title: "AI & Software Engineering Insights",
   description:
     "Expert insights, technical blueprints, and actionable guides on enterprise AI automation, custom LLM fine-tuning, and modern software architecture.",
   alternates: {
