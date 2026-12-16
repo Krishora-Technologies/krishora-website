@@ -10,9 +10,45 @@ export type BlogPost = {
   date: string;
   author: string;
   excerpt: string;
+  category: string;
   coverImage?: string;
   content: string;
 };
+
+function inferBlogCategory(slug: string, explicit?: string): string {
+  if (explicit) return explicit;
+  const s = slug.toLowerCase();
+  if (s.includes("agentic") || s.includes("ai-agent")) return "Agentic AI";
+  if (
+    s.includes("ai-chat") ||
+    s.includes("ai-automation") ||
+    s.includes("ai-app")
+  ) {
+    return "AI & Automation";
+  }
+  if (
+    s.includes("flutter") ||
+    s.includes("mobile-app") ||
+    s.includes("testing")
+  ) {
+    return "App & Engineering";
+  }
+  if (
+    s.includes("hotel") ||
+    s.includes("restaurant") ||
+    s.includes("medical") ||
+    s.includes("inventory") ||
+    s.includes("whatsapp") ||
+    s.includes("erp") ||
+    s.includes("crm") ||
+    s.includes("accounting") ||
+    s.includes("billing") ||
+    s.includes("tally")
+  ) {
+    return "Industry Software";
+  }
+  return "Custom Software";
+}
 
 export function getPostSlugs() {
   if (!fs.existsSync(postsDirectory)) {
@@ -33,6 +69,7 @@ export function getPostBySlug(slug: string): BlogPost {
     date: data.date || "",
     author: data.author || "Krishora Technologies",
     excerpt: data.excerpt || "",
+    category: inferBlogCategory(realSlug, data.category),
     coverImage: data.coverImage,
     content,
   };

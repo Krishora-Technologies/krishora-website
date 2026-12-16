@@ -28,6 +28,31 @@ const nextConfig: NextConfig = {
         destination: "https://www.krishoratech.com/:path*",
         permanent: true,
       },
+      {
+        source: "/blog/best-software-agency-in-mumbai",
+        destination: "/ai-automation-agency-mumbai",
+        permanent: true,
+      },
+      {
+        source: "/blog/top-ai-consulting-services-mumbai",
+        destination: "/ai-automation-agency-mumbai",
+        permanent: true,
+      },
+      {
+        source: "/blog/best-software-agency-in-thane",
+        destination: "/ai-automation-agency-thane",
+        permanent: true,
+      },
+      {
+        source: "/blog/leading-ai-software-agency-maharashtra",
+        destination: "/blog",
+        permanent: true,
+      },
+      {
+        source: "/blog/best-llm-development-company-india",
+        destination: "/llm-development-company-mumbai",
+        permanent: true,
+      },
     ];
   },
 };

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import Script from "next/script";
+import BlogGridClient from "@/components/BlogGridClient";
 import { getAllPosts } from "@/lib/blog";
 import "../../styles/pages/landing.css";
 import { getCanonicalUrl, SITE_URL } from "@/lib/site";
@@ -140,79 +141,9 @@ export default function BlogIndexPage() {
           automation, and custom software development.
         </p>
 
-        <div
-          style={{
-            display: "grid",
-            gridTemplateColumns: "repeat(auto-fill, minmax(320px, 1fr))",
-            gap: "28px",
-          }}
-        >
-          {posts.map((post) => (
-            <Link
-              href={`/blog/${post.slug}`}
-              key={post.slug}
-              style={{ textDecoration: "none" }}
-            >
-              <div className="blog-card">
-                <div
-                  style={{
-                    fontSize: "0.85rem",
-                    color: "var(--accent-1, #2563eb)",
-                    fontWeight: 600,
-                    letterSpacing: "0.06em",
-                    textTransform: "uppercase",
-                    marginBottom: "14px",
-                  }}
-                >
-                  {new Date(post.date).toLocaleDateString("en-US", {
-                    month: "long",
-                    day: "numeric",
-                    year: "numeric",
-                  })}
-                </div>
-                <h2
-                  style={{
-                    fontSize: "1.4rem",
-                    fontWeight: 700,
-                    color: "var(--text-primary, #0f172a)",
-                    marginBottom: "14px",
-                    lineHeight: 1.3,
-                    fontFamily: "var(--font-display, 'Oswald', sans-serif)",
-                  }}
-                >
-                  {post.title}
-                </h2>
-                <p
-                  style={{
-                    color: "var(--text-muted, #475569)",
-                    lineHeight: 1.65,
-                    fontSize: "0.98rem",
-                    display: "-webkit-box",
-                    WebkitLineClamp: 3,
-                    WebkitBoxOrient: "vertical",
-                    overflow: "hidden",
-                    flexGrow: 1,
-                  }}
-                >
-                  {post.excerpt}
-                </p>
-                <div
-                  style={{
-                    marginTop: "20px",
-                    display: "flex",
-                    alignItems: "center",
-                    fontSize: "0.92rem",
-                    color: "var(--accent-1, #2563eb)",
-                    fontWeight: 600,
-                    gap: "6px",
-                  }}
-                >
-                  Read Article &rarr;
-                </div>
-              </div>
-            </Link>
-          ))}
-        </div>
+        <BlogGridClient
+          posts={posts.map(({ content: _content, ...rest }) => rest)}
+        />
       </div>
     </main>
   );

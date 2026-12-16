@@ -24,11 +24,15 @@ export function inferCategoryFromSlug(slug: string): string {
   if (
     s.includes("ai-chat") ||
     s.includes("llm") ||
-    s.includes("ai-consulting")
+    s.includes("agentic") ||
+    s.includes("ai-app") ||
+    s.includes("ai-business-automation")
   ) {
     return "Private AI Chat (Own Your Data)";
   }
-  if (s.includes("mobile-app")) return "Custom Mobile App";
+  if (s.includes("mobile-app") || s.includes("flutter")) {
+    return "Custom Mobile App";
+  }
   if (s.includes("testing")) return "Software QA & Testing";
   return "Custom Enterprise Software";
 }
